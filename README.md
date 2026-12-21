@@ -12,9 +12,9 @@
 Una forma más clara de conocer, administrar y optimizar tu PC con Windows.<br>
 A clearer way to understand, manage, and optimize your Windows PC.
 
-<p><code>Windows 10 / 11</code> · <code>Beta 0.1 — B1</code> · <code>ES / EN</code> · <code>Closed source</code></p>
+<p><code>Windows 11 only</code> · <code>Public release: B1</code> · <code>B2 closed beta</code> · <code>ES / EN</code> · <code>Closed source</code></p>
 
-**[Descarga / Download](#rendifly-download)** · [Primeros pasos / Quick start](#rendifly-quickstart) · [📸 Capturas / Screenshots](#rendifly-screenshots) · [Guía / Guide](#rendifly-guide) · [Privacidad / Privacy](#rendifly-privacy) · [Seguridad / Security](#rendifly-security) · [Creador / Creator](#rendifly-creator) · [Ayuda / Support](#rendifly-support)
+**[Descarga / Download](#rendifly-download)** · [B2 preview](#rendifly-b2-preview) · [Primeros pasos / Quick start](#rendifly-quickstart) · [📸 Capturas / Screenshots](#rendifly-screenshots) · [Guía / Guide](#rendifly-guide) · [Privacidad / Privacy](#rendifly-privacy) · [Seguridad / Security](#rendifly-security) · [Creador / Creator](#rendifly-creator) · [Ayuda / Support](#rendifly-support) · [Sitio web / Website](https://rendiflypcmanager-web.github.io/Rendifly-Manager/)
 
 [🇪🇸 Español](#rendifly-espanol) · [🇺🇸 English](#rendifly-english)
 
@@ -41,17 +41,35 @@ Rendifly Manager brings monitoring, processes, cleanup, startup apps, profiles, 
 
 This is the official repository for documentation, screenshots, and support. Rendifly Manager is a **closed-source** product; its source code is private.
 
+<a id="rendifly-b2-preview"></a>
+
+## Vista previa B2 / B2 preview
+
+**Estado actual:** B2 está en beta cerrada y no está disponible para descarga pública. B1 (`v0.1.0-beta.1`) sigue siendo la última versión pública en [GitHub Releases](https://github.com/rendiflypcmanager-web/Rendifly-Manager/releases). Rendifly Manager está diseñado exclusivamente para Windows 11.
+
+**Current status:** B2 is in closed beta and is not publicly downloadable. B1 (`v0.1.0-beta.1`) remains the latest public release on [GitHub Releases](https://github.com/rendiflypcmanager-web/Rendifly-Manager/releases). Rendifly Manager is designed exclusively for Windows 11.
+
+La interfaz mostrada aquí corresponde a B2; la sección de capturas más abajo conserva imágenes de B1. / The interface shown here is from B2; the screenshot gallery below preserves B1 images.
+
+![Rendifly Manager B2 dashboard](website/assets/rendifly-dashboard-capture.webp)
+
+![Rendifly Manager B2 Autopilot](website/assets/rendifly-autopilot.webp)
+
+![Rendifly Manager B2 Gaming Panel](website/assets/rendifly-photo-gaming-01-screen.webp)
+
 <a id="rendifly-download"></a>
 
 ## Descarga / Download
 
 > **[⬇️ Descargar Rendifly Manager 0.1 Beta — B1 / Download Rendifly Manager 0.1 Beta — B1](https://github.com/rendiflypcmanager-web/Rendifly-Manager/releases/download/v0.1.0-beta.1/RendiflyManagerSetup.exe)**
 
+La beta cerrada B2 aún no está disponible públicamente. Este enlace descarga la última versión pública, B1. / The B2 closed beta is not publicly available. This link downloads the latest public version, B1.
+
 | | Español | English |
 | --- | --- | --- |
 | Versión / Version | Beta 0.1 — B1 | Beta 0.1 — B1 |
 | Estado / Status | **Disponible como beta pública.** | **Available as a public beta.** |
-| Requisitos / Requirements | Windows 10 o Windows 11. | Windows 10 or Windows 11. |
+| Requisitos / Requirements | Windows 11. | Windows 11 only. |
 | Release oficial / Official release | [Ver versión, notas y verificación](https://github.com/rendiflypcmanager-web/Rendifly-Manager/releases/tag/v0.1.0-beta.1) | [View release, notes, and verification](https://github.com/rendiflypcmanager-web/Rendifly-Manager/releases/tag/v0.1.0-beta.1) |
 
 El instalador oficial ya está disponible en GitHub Releases. Descarga **`RendiflyManagerSetup.exe`** y consulta la [verificación de seguridad](#rendifly-security) antes de instalar. Los archivos «Source code» que GitHub ofrece contienen la documentación de este repositorio; no son el instalador.
