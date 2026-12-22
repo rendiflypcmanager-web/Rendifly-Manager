@@ -6,6 +6,24 @@ Este archivo documenta cambios del repositorio y el estado de las versiones de R
 
 This file documents repository changes and the status of Rendifly Manager versions.
 
+## 2026-12-22 — Avisos legales y presentación del proyecto / Legal notices and project presentation
+
+### Español
+
+- Se amplía la política de cookies para explicar `sessionStorage` y el tratamiento técnico del proveedor GitHub Pages.
+- Se añade un aviso de cookies informativo en los pies de página; no solicita consentimiento porque el sitio no instala cookies propias de publicidad ni analítica.
+- Se agregan términos específicos para el uso del sitio web, separados de los términos de la aplicación.
+- Se presenta al creador y el propósito de Rendifly, y se actualizan las tarjetas de comentarios y soporte con iconos SVG propios.
+- La navegación móvil ahora se ajusta a varias líneas para evitar desbordamiento horizontal; se actualiza la versión de caché CSS.
+
+### English
+
+- The cookie policy now explains `sessionStorage` and technical processing by the GitHub Pages hosting provider.
+- An informational cookie notice is added to page footers; it does not request consent because the site sets no first-party advertising or analytics cookies.
+- Website-specific terms are added separately from the application terms.
+- The creator and purpose of Rendifly are introduced, and feedback/support cards receive custom SVG icons.
+- Mobile navigation now wraps to prevent horizontal overflow, and the CSS cache version is updated.
+
 ## 2026-12-21 — Sitio web y estado del producto / Website and product status
 
 ### Español

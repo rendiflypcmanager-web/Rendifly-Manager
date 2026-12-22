@@ -4,7 +4,9 @@ Sitio estático bilingüe (español e inglés) para Rendifly Manager. El diseño
 
 Rendifly Manager está diseñado **exclusivamente para Windows 11**. B2 está en beta cerrada y B3 en desarrollo; el instalador B2 aún no está disponible públicamente. GitHub Releases ofrece actualmente la versión pública B1 (`v0.1.0-beta.1`). La sección de versiones distingue B2 de la versión pública B1. El sitio no aloja instaladores.
 
-La web no recibe formularios ni guarda datos de visitantes. La preferencia de tema se conserva únicamente durante la sesión de la pestaña mediante `sessionStorage`. Las capturas y demostraciones de producto se sirven desde `website/assets/`; no se publica el PDF local del equipo.
+La web no recibe formularios ni guarda datos de visitantes. No instala cookies propias de publicidad o analítica; la preferencia de tema se conserva únicamente durante la sesión de la pestaña mediante `sessionStorage`. Los pies de página enlazan la política de cookies y muestran un aviso informativo, no un consentimiento de cookies. GitHub Pages puede procesar datos técnicos de acceso como proveedor de alojamiento. Las capturas y demostraciones de producto se sirven desde `website/assets/`; no se publica el PDF local del equipo.
+
+La página de inicio incluye una sección sobre el creador y el propósito del proyecto. La página de términos distingue las condiciones del sitio web de los términos de uso de la aplicación.
 
 ## Desarrollo local
 
