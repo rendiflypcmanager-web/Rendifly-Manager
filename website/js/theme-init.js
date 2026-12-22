@@ -1,1 +1,1 @@
-try { const theme = sessionStorage.getItem("rendifly-site-theme"); if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme; } catch {}
+try { if (sessionStorage.getItem("rendifly-site-storage-consent") === "accepted") { const theme = sessionStorage.getItem("rendifly-site-theme"); if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme; } } catch (error) { console.warn("Could not read the website theme preference.", error); }

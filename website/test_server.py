@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from html import unescape
 import re
 import tempfile
 import threading
@@ -49,6 +50,8 @@ class WebsiteServerTests(unittest.TestCase):
                 self.assertIn("data-es=", text)
                 self.assertIn("data-en=", text)
                 self.assertNotIn("<form", text.lower())
+                self.assertIn('class="footer-cookie-note"', text)
+                self.assertIn('href="/cookies"', text)
 
     def test_site_does_not_collect_submissions_or_serve_private_files(self) -> None:
         status, _, _ = self.request("POST", "/api/submissions", b"name=visitor")
@@ -97,6 +100,42 @@ class WebsiteServerTests(unittest.TestCase):
         for url in ("https://forms.gle/kz4a8UNmcw5N765b6", "https://forms.gle/kyuMTrc27NwPn5KN7"):
             with self.subTest(url=url):
                 self.assertIn(f'href="{url}"', text)
+        self.assertIn("<svg viewBox=\"0 0 24 24\"><path", text)
+        self.assertIn("contact-arrow", text)
+        self.assertNotIn("&#8599;", text)
+
+    def test_cookie_policy_and_first_visit_storage_choices_are_disclosed(self) -> None:
+        _, _, body = self.request("GET", "/cookies")
+        text = body.decode("utf-8")
+        self.assertIn("Política de cookies", text)
+        self.assertIn("sessionStorage", text)
+        self.assertIn("aceptar o rechazar", text)
+        _, _, script = self.request("GET", "/js/site.js?v=23")
+        self.assertIn("data-cookie-accept", script.decode("utf-8"))
+        self.assertIn("data-cookie-reject", script.decode("utf-8"))
+        self.assertIn("storageConsent === null", script.decode("utf-8"))
+        _, _, theme_init = self.request("GET", "/js/theme-init.js?v=2")
+        self.assertIn('sessionStorage.getItem("rendifly-site-storage-consent") === "accepted"', theme_init.decode("utf-8"))
+        self.assertIn("GitHub", text)
+        self.assertIn("Last updated: December 22, 2026", text)
+        self.assertNotIn("aceptar todas", text.lower())
+
+    def test_homepage_introduces_the_creator_and_project(self) -> None:
+        _, _, body = self.request("GET", "/")
+        text = body.decode("utf-8")
+        self.assertIn('id="creador"', text)
+        self.assertIn("Ariel Arce", text)
+        self.assertIn("proyecto independiente", text)
+        self.assertIn("independent project", text)
+        self.assertIn('href="#creador"', text)
+
+    def test_website_terms_are_distinct_from_product_terms(self) -> None:
+        _, _, body = self.request("GET", "/terminos")
+        text = unescape(body.decode("utf-8"))
+        self.assertIn("Términos y condiciones del sitio web", text)
+        self.assertIn("Website terms and conditions", text)
+        self.assertIn("El sitio no solicita cuentas", text)
+        self.assertIn("sitio se ofrece tal cual", text)
 
     def test_landing_page_communicates_value_and_has_official_links(self) -> None:
         _, _, body = self.request("GET", "/")
@@ -173,7 +212,7 @@ class WebsiteServerTests(unittest.TestCase):
         self.assertEqual(text.count('class="social-symbol"'), 3)
 
     def test_video_fallbacks_and_scroll_reveals_respect_loading_and_motion(self) -> None:
-        status, _, script = self.request("GET", "/js/site.js?v=22")
+        status, _, script = self.request("GET", "/js/site.js?v=23")
         self.assertEqual(status, 200)
         source = script.decode("utf-8")
         self.assertIn('video.addEventListener("playing"', source)
@@ -185,14 +224,15 @@ class WebsiteServerTests(unittest.TestCase):
         self.assertIn(".reveal-on-scroll.is-visible", css)
         self.assertIn("@media (prefers-reduced-motion: reduce)", css)
 
-    def test_privacy_pages_identify_github_pages_and_session_storage(self) -> None:
+    def test_privacy_pages_identify_github_pages_and_cookie_storage_policy(self) -> None:
         for path in ("/privacidad", "/cookies"):
             with self.subTest(path=path):
                 _, _, body = self.request("GET", path)
                 text = body.decode("utf-8")
                 self.assertIn("GitHub Pages", text)
-                self.assertIn("session storage", text.lower())
                 self.assertNotIn("pesta?a", text)
+                if path == "/cookies":
+                    self.assertIn("sessionstorage", text.lower())
 
     def test_github_pages_build_only_publishes_allowlisted_site_files(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
@@ -218,7 +258,7 @@ class WebsiteServerTests(unittest.TestCase):
 
             index = (output / "index.html").read_text(encoding="utf-8")
             self.assertIn('href="/Rendifly-Manager/privacidad/"', index)
-            self.assertIn('src="/Rendifly-Manager/js/site.js?v=22"', index)
+            self.assertIn('src="/Rendifly-Manager/js/site.js?v=23"', index)
             self.assertFalse((output / "data" / "submissions.sqlite3").exists())
             self.assertFalse((output / "manage_submissions.py").exists())
             self.assertFalse((output / ".capture-data").exists())
@@ -293,6 +333,11 @@ class WebsiteServerTests(unittest.TestCase):
                 self.assertIn(token, css)
         self.assertNotIn("#b6ef67", css)
         self.assertNotIn("#c1f47b", css)
+
+    def test_mobile_navigation_wraps_to_prevent_page_overflow(self) -> None:
+        _, _, body = self.request("GET", "/css/site.css")
+        css = body.decode("utf-8")
+        self.assertRegex(css, re.compile(r"@media \(max-width: 680px\)[\s\S]*?\.main-nav\s*\{[^}]*flex-wrap:\s*wrap"))
 
 
 if __name__ == "__main__":
