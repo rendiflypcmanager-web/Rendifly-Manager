@@ -1,29 +1,26 @@
 <div align="center">
 
-![Rendifly Manager](assets/Imagen%20de%20Codex%2017%20sept%202026%2C%2017_10_54.png)
-
 # Rendifly Manager
 
 ### Understand your PC. Control it your way.
 
 A desktop app to understand, manage, and maintain your Windows 11 PC.
 
-![Windows 11](https://img.shields.io/badge/Windows-11-0078D4?logo=windows11&logoColor=white)
-![Status](https://img.shields.io/badge/public%20version-B1-blue)
-![License](https://img.shields.io/badge/license-proprietary-inactive)
+<video src="https://raw.githubusercontent.com/rendiflypcmanager-web/Rendifly-Manager/main/assets/rendifly-promo-en.mp4" controls autoplay loop muted playsinline preload="metadata" width="900" aria-label="Rendifly Manager promotional video"></video>
 
-**[Download B1](https://github.com/rendiflypcmanager-web/Rendifly-Manager/releases/tag/v0.1.0-beta.1)** ·
-[Official website](https://rendiflypcmanager-web.github.io/Rendifly-Manager/) ·
-[Leer en español](README.md)
+<p>
+  <a href="https://github.com/rendiflypcmanager-web/Rendifly-Manager/releases/tag/v0.1.0-beta.1">Download public beta B1</a>
+  &nbsp;·&nbsp;
+  <a href="https://rendiflypcmanager-web.github.io/Rendifly-Manager/">Official website</a>
+  &nbsp;·&nbsp;
+  <a href="LICENSE">Proprietary license</a>
+  &nbsp;·&nbsp;
+  <a href="README.md">Leer en español</a>
+</p>
 
 </div>
 
-> **Product status:** B1 (`v0.1.0-beta.1`) is the latest public release. B2 is in closed beta and is not publicly available for download. Rendifly Manager is designed exclusively for Windows 11.
-
-## Promotional videos
-
-- [Watch the promotional video — English](assets/rendifly-promo-en.mp4)
-- [Ver video promocional — versión v2](assets/rendifly-promo-v2.mp4)
+> **Compatibility:** Windows 11. **Public release:** B1 (`v0.1.0-beta.1`). **B2:** closed beta, not available for public download.
 
 ## What you can do
 
@@ -38,15 +35,22 @@ Rendifly Manager brings together tools for checking your PC and managing selecte
 
 Feature availability and reported information depend on Windows and your hardware. Some actions can terminate processes, delete files, or change settings; review each action and keep backups.
 
-## Preview
+## B2 preview
 
 These screenshots show **B2**, which remains in closed beta; they do not represent the public B1 installer.
 
-| Dashboard | Autopilot |
-|---|---|
-| ![Rendifly Manager B2 dashboard](website/assets/rendifly-dashboard-capture.webp) | ![Rendifly Manager B2 Autopilot](website/assets/rendifly-autopilot.webp) |
+<div align="center">
 
-![Rendifly Manager B2 Gaming Panel](website/assets/rendifly-photo-gaming-01-screen.webp)
+<table>
+<tr>
+<td align="center"><strong>Dashboard</strong><br><img src="website/assets/rendifly-dashboard-capture.webp" alt="Rendifly Manager B2 dashboard" width="100%"></td>
+<td align="center"><strong>Autopilot</strong><br><img src="website/assets/rendifly-autopilot.webp" alt="Rendifly Manager B2 Autopilot" width="100%"></td>
+</tr>
+</table>
+
+<img src="website/assets/rendifly-photo-gaming-01-screen.webp" alt="Rendifly Manager B2 Gaming Panel" width="80%">
+
+</div>
 
 ## Download and install
 
@@ -79,3 +83,7 @@ Before sharing screenshots, logs, or reports, check whether they contain file pa
 ## License
 
 Rendifly Manager is proprietary, closed-source software. Publishing this repository does not grant permission to copy, modify, or redistribute the software or original project materials, except as permitted by law or authorized in writing by the rights holder. See [`LICENSE`](LICENSE) for the full notice.
+
+## About this repository
+
+GitHub lists HTML, CSS, JavaScript, and Python because this public repository contains the website, documentation, and supporting tools. The desktop application's source code is not published here, so the **Languages** indicator does not tell you which language the application itself uses.
