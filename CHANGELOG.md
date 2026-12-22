@@ -2,6 +2,24 @@
 
 [Volver al README / Back to README](README.md)
 
+## 2026-12-22 — README bilingüe, licencia y seguridad / Bilingual README, license, and security
+
+### Español
+
+- Se reemplaza la portada bilingüe extensa por README separados en español e inglés, con estado de versiones, descarga, capturas, videos y enlaces documentales.
+- Se incorpora el aviso propietario como `LICENSE`, la ruta esperada por el sitio web, y una política para reportar vulnerabilidades.
+- Se identifica la auditoría de septiembre de 2026 como histórica para evitar confundirla con las políticas vigentes.
+- Se sincronizan los términos del repositorio y del sitio, y se eliminan referencias a un EULA que no está publicado aquí.
+- Se enlazan los dos videos promocionales proporcionados.
+
+### English
+
+- Replaces the long mixed-language landing page with separate Spanish and English READMEs covering release status, downloads, screenshots, videos, and documentation.
+- Publishes the proprietary notice as `LICENSE`, the path expected by the website, and adds a vulnerability reporting policy.
+- Marks the September 2026 audit as historical so it is not mistaken for current policy.
+- Synchronizes repository and website terms and removes references to an EULA that is not published here.
+- Adds links to the two supplied promotional videos.
+
 Este archivo documenta cambios del repositorio y el estado de las versiones de Rendifly Manager.
 
 This file documents repository changes and the status of Rendifly Manager versions.

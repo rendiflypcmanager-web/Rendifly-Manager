@@ -1,5 +1,7 @@
-# Auditoría actual de privacidad, protección de datos, seguridad y documentación  
-## Rendifly Manager — estado posterior a las mejoras de Beta 2
+# Registro histórico de auditoría de privacidad, protección de datos, seguridad y documentación
+## Rendifly Manager — revisión del 21 de septiembre de 2026
+
+> **Aviso: este documento está obsoleto y no es una política vigente.** Se redactó para una implementación anterior y contiene afirmaciones que contradicen los documentos y el estado del producto actuales, incluida información de licencia y privacidad. No lo uses para determinar el comportamiento de una versión publicada ni como asesoría legal. Consulta [`PRIVACY.es.md`](PRIVACY.es.md), [`PRIVACY.md`](PRIVACY.md), [`TERMS.es.md`](TERMS.es.md) y [`TERMS.md`](TERMS.md); las afirmaciones sobre el funcionamiento del ejecutable deben verificarse contra la versión concreta.
 
 **Fecha de revisión:** 21 de septiembre de 2026  
 **Alcance:** implementación actual del proyecto Rendifly Manager.  

@@ -26,7 +26,7 @@
 ---
 
 
-<p align="center"><strong>Windows 10 · Windows 11 &nbsp; | &nbsp; 0.1 Beta — B1 &nbsp; | &nbsp; Código cerrado / Closed source</strong></p>
+<p align="center"><strong>Windows 11 &nbsp; | &nbsp; 0.1 Beta — B1 &nbsp; | &nbsp; Código cerrado / Closed source</strong></p>
 
 <p align="center">
   Tu PC, más fácil de entender y gestionar.<br>
@@ -39,7 +39,7 @@
 
 <p align="center"><em>Cada PC es diferente. Rendifly también debería serlo.<br>Every PC is different. Rendifly should be too.</em></p>
 
-[Inicio rápido / Quick start](#rendifly-quickstart) · [Privacidad / Privacy](#rendifly-privacy) · [Soporte / Support](#rendifly-support) · [Cambios / Changelog](CHANGELOG.md) · [Licencia / License](LICENSE.md)
+[Inicio rápido / Quick start](#rendifly-quickstart) · [Privacidad / Privacy](#rendifly-privacy) · [Soporte / Support](#rendifly-support) · [Cambios / Changelog](CHANGELOG.md) · [Licencia / License](LICENSE)
 
 ## Tu PC en un solo lugar / Your PC in one place
 
@@ -62,7 +62,7 @@ Rendifly Manager brings together tools to understand your computer and manage ho
 
 ### Español
 
-**Sistema operativo:** Windows 10 o Windows 11.
+**Sistema operativo:** Windows 11.
 
 1. Ejecuta el instalador de Rendifly Manager y sigue el asistente, como con cualquier aplicación de Windows.
 2. Abre Rendifly Manager y completa la bienvenida inicial.
@@ -72,7 +72,7 @@ Para desinstalarlo, busca Rendifly Manager en la lista de aplicaciones instalada
 
 ### English
 
-**Operating system:** Windows 10 or Windows 11.
+**Operating system:** Windows 11.
 
 1. Run the Rendifly Manager installer and follow the setup wizard, just like any other Windows application.
 2. Open Rendifly Manager and complete the welcome steps.
@@ -112,7 +112,7 @@ Check existing Issues before opening a new one. Include your Rendifly version, W
 
 **Contacto / Contact:** [rendiflypcmanager@gmail.com](mailto:rendiflypcmanager@gmail.com)
 
-**Código cerrado / Closed source:** Rendifly Manager es software propietario. Consulta el [aviso de derechos](LICENSE.md). / Rendifly Manager is proprietary software. See the [rights notice](LICENSE.md).
+**Código cerrado / Closed source:** Rendifly Manager es software propietario. Consulta el [aviso de derechos](LICENSE). / Rendifly Manager is proprietary software. See the [rights notice](LICENSE).
 
 ---
 
