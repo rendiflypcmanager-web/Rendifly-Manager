@@ -2,6 +2,20 @@
 
 [Volver al README / Back to README](README.md)
 
+## 2026-12-22 — Videos integrados en los README / Embedded README videos
+
+### Español
+
+- Se reemplaza la imagen de portada por el video promocional en bucle y se elimina la lista de enlaces de descarga de videos.
+- Se separa el video en español del video en inglés y se enlazan directamente las acciones útiles: descarga B1, sitio oficial y licencia.
+- Se reemplazan las insignias sin destino por información clara y se explica por qué GitHub detecta HTML en este repositorio documental.
+
+### English
+
+- Replaces the cover image with the looping promotional video and removes the promotional video download links.
+- Gives each language its own video and links the useful actions directly: B1 download, official website, and license.
+- Replaces badges without destinations with clear information and explains why GitHub detects HTML in this documentation repository.
+
 ## 2026-12-22 — README bilingüe, licencia y seguridad / Bilingual README, license, and security
 
 ### Español
