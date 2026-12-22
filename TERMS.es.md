@@ -1,14 +1,12 @@
 
 ## 2. Términos y Condiciones
 
-> Estado: **APROBADO PARA PUBLICACIÓN**.
-
 Rendifly Manager y su sitio web oficial
 
 
 ### 2.1 Aceptación
 
-Estos Términos y Condiciones regulan el acceso al sitio web oficial de Rendifly Manager y la descarga, instalación y uso de la aplicación Rendifly Manager B2 (versión 2.0.0), titularidad de Ariel Arce (en adelante, «el Titular»). Al descargar, instalar o usar la aplicación o el sitio, el Usuario acepta estos términos, el Contrato de Licencia de Usuario Final (EULA) y la Política de Privacidad.
+Estos Términos y Condiciones regulan el acceso al sitio web oficial de Rendifly Manager y la descarga, instalación y uso de la aplicación Rendifly Manager B2 (versión 2.0.0), titularidad de Ariel Arce (en adelante, «el Titular»). Al descargar, instalar o usar la aplicación o el sitio, el Usuario acepta estos términos y la Política de Privacidad.
 
 
 ### 2.2 Descripción del servicio
@@ -33,7 +31,7 @@ La aplicación está dirigida a personas interesadas en la tecnología y en apre
 
 ### 2.6 Licencia y propiedad intelectual
 
-El uso de la aplicación se rige por el EULA. El software, el nombre Rendifly, los logotipos y los contenidos propios del sitio pertenecen al Titular. Queda prohibido copiarlos, redistribuirlos o usarlos como propios sin autorización escrita, salvo lo que permita la ley. El nombre Rendifly no está registrado como marca.
+El software, el nombre Rendifly, los logotipos y los contenidos propios del sitio pertenecen al Titular. Queda prohibido copiarlos, redistribuirlos o usarlos como propios sin autorización escrita, salvo lo que permita la ley. El nombre Rendifly no está registrado como marca. Las condiciones de uso del software se describen en estos Términos y en la licencia propietaria.
 
 
 ### 2.7 Enlaces y servicios de terceros
@@ -58,7 +56,7 @@ La aplicación incluye funciones que pueden eliminar archivos, cerrar procesos o
 
 ### 2.11 Exclusión de garantías y limitación de responsabilidad
 
-Se aplican las secciones 1.8 y 1.9 del EULA. En la máxima medida permitida por la ley, el software se ofrece «tal cual» y el Titular no responde por daños indirectos, pérdida de datos o interrupciones, salvo dolo o culpa grave, y sin perjuicio de los derechos irrenunciables del Usuario consumidor.
+En la máxima medida permitida por la ley, el software se ofrece «tal cual» y el Titular no responde por daños indirectos, pérdida de datos o interrupciones, salvo dolo o culpa grave, y sin perjuicio de los derechos irrenunciables del Usuario consumidor.
 
 
 ### 2.12 Ley aplicable
@@ -129,7 +127,7 @@ Las métricas, temperaturas y diagnósticos son orientativos y dependen de lo qu
 
 ### 3.8 Incumplimiento
 
-El incumplimiento de estas reglas puede terminar la licencia de uso conforme al EULA. Si la ley lo permite, el Titular puede ejercer las acciones que le correspondan.
+El incumplimiento de estas reglas puede terminar el permiso de uso de la aplicación. Si la ley lo permite, el Titular puede ejercer las acciones que le correspondan.
 
 
 ### 3.9 Contacto

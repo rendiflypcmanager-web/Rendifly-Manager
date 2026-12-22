@@ -1,12 +1,10 @@
 ## 2. Terms and Conditions
 
-> Status: **APPROVED FOR PUBLICATION**.
-
 Rendifly Manager and its official website
 
 ### 2.1 Acceptance
 
-These Terms and Conditions govern access to the official Rendifly Manager website and the download, installation, and use of the Rendifly Manager B2 application (version 2.0.0), owned by Ariel Arce (hereinafter, the "Owner"). By downloading, installing, or using the application or the website, the User accepts these terms, the End User License Agreement (EULA), and the Privacy Policy.
+These Terms and Conditions govern access to the official Rendifly Manager website and the download, installation, and use of the Rendifly Manager B2 application (version 2.0.0), owned by Ariel Arce (hereinafter, the "Owner"). By downloading, installing, or using the application or the website, the User accepts these terms and the Privacy Policy.
 
 ### 2.2 Description of the service
 
@@ -26,7 +24,7 @@ The application is intended for people interested in technology and learning to 
 
 ### 2.6 License and intellectual property
 
-Use of the application is governed by the EULA. The software, the Rendifly name, logos, and original website content belong to the Owner. Copying, redistributing, or using them as one's own without written authorization is prohibited, except as permitted by law. The Rendifly name is not registered as a trademark.
+The software, the Rendifly name, logos, and original website content belong to the Owner. Copying, redistributing, or using them as one's own without written authorization is prohibited, except as permitted by law. The Rendifly name is not registered as a trademark. The terms for using the software are described in these Terms and in the proprietary license.
 
 ### 2.7 Third-party links and services
 
@@ -46,11 +44,11 @@ The application includes functions that may delete files, terminate processes, o
 
 ### 2.11 Disclaimer of warranties and limitation of liability
 
-Sections 1.8 and 1.9 of the EULA apply. To the maximum extent permitted by law, the software is provided "as is," and the Owner is not liable for indirect damages, data loss, or interruptions, except in cases of willful misconduct or gross negligence, and without prejudice to the User's non-waivable consumer rights.
+To the maximum extent permitted by law, the software is provided "as is," and the Owner is not liable for indirect damages, data loss, or interruptions, except in cases of willful misconduct or gross negligence, and without prejudice to the User's non-waivable consumer rights.
 
 ### 2.12 Governing law
 
-These terms are governed by the laws of the Republic of Ecuador, including the Organic Law on Personal Data Protection , the Organic Law on Consumer Protection , the Law on Electronic Commerce, Electronic Signatures and Data Messages , and the Organic Code of the Social Economy of Knowledge, Creativity and Innovation . Disputes shall be submitted to the competent courts of the Republic of Ecuador.
+These terms are governed by the laws of the Republic of Ecuador, including the Organic Law on Personal Data Protection, the Organic Law on Consumer Protection, the Law on Electronic Commerce, Electronic Signatures and Data Messages, and the Organic Code of the Social Economy of Knowledge, Creativity and Innovation. Disputes shall be submitted to the competent courts of the Republic of Ecuador.
 
 ### 2.13 Contact
 
@@ -104,7 +102,7 @@ Metrics, temperatures, and diagnostics are for guidance and depend on what Windo
 
 ### 3.8 Breach
 
-A breach of these rules may terminate the license to use the software under the EULA. Where permitted by law, the Owner may pursue any remedies available to them.
+A breach of these rules may terminate permission to use the application. Where permitted by law, the Owner may pursue any remedies available to them.
 
 ### 3.9 Contact
 
