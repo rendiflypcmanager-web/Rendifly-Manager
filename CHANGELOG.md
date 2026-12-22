@@ -11,7 +11,7 @@ This file documents repository changes and the status of Rendifly Manager versio
 ### Español
 
 - Se amplía la política de cookies para explicar `sessionStorage` y el tratamiento técnico del proveedor GitHub Pages.
-- Se añade un aviso de cookies informativo en los pies de página; no solicita consentimiento porque el sitio no instala cookies propias de publicidad ni analítica.
+- Se incorpora un panel inicial para aceptar o rechazar el almacenamiento opcional del tema; la elección dura la sesión de la pestaña y no activa analítica ni publicidad.
 - Se agregan términos específicos para el uso del sitio web, separados de los términos de la aplicación.
 - Se presenta al creador y el propósito de Rendifly, y se actualizan las tarjetas de comentarios y soporte con iconos SVG propios.
 - La navegación móvil ahora se ajusta a varias líneas para evitar desbordamiento horizontal; se actualiza la versión de caché CSS.
@@ -19,7 +19,7 @@ This file documents repository changes and the status of Rendifly Manager versio
 ### English
 
 - The cookie policy now explains `sessionStorage` and technical processing by the GitHub Pages hosting provider.
-- An informational cookie notice is added to page footers; it does not request consent because the site sets no first-party advertising or analytics cookies.
+- A first-visit panel lets visitors accept or reject optional theme storage; the choice lasts for the tab session and does not enable analytics or advertising.
 - Website-specific terms are added separately from the application terms.
 - The creator and purpose of Rendifly are introduced, and feedback/support cards receive custom SVG icons.
 - Mobile navigation now wraps to prevent horizontal overflow, and the CSS cache version is updated.

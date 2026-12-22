@@ -104,12 +104,18 @@ class WebsiteServerTests(unittest.TestCase):
         self.assertIn("contact-arrow", text)
         self.assertNotIn("&#8599;", text)
 
-    def test_cookie_policy_explains_session_storage_and_no_consent_banner(self) -> None:
+    def test_cookie_policy_and_first_visit_storage_choices_are_disclosed(self) -> None:
         _, _, body = self.request("GET", "/cookies")
         text = body.decode("utf-8")
         self.assertIn("Política de cookies", text)
         self.assertIn("sessionStorage", text)
-        self.assertIn("No se requiere aceptar cookies", text)
+        self.assertIn("aceptar o rechazar", text)
+        _, _, script = self.request("GET", "/js/site.js?v=23")
+        self.assertIn("data-cookie-accept", script.decode("utf-8"))
+        self.assertIn("data-cookie-reject", script.decode("utf-8"))
+        self.assertIn("storageConsent === null", script.decode("utf-8"))
+        _, _, theme_init = self.request("GET", "/js/theme-init.js?v=2")
+        self.assertIn('sessionStorage.getItem("rendifly-site-storage-consent") === "accepted"', theme_init.decode("utf-8"))
         self.assertIn("GitHub", text)
         self.assertIn("Last updated: December 22, 2026", text)
         self.assertNotIn("aceptar todas", text.lower())
@@ -206,7 +212,7 @@ class WebsiteServerTests(unittest.TestCase):
         self.assertEqual(text.count('class="social-symbol"'), 3)
 
     def test_video_fallbacks_and_scroll_reveals_respect_loading_and_motion(self) -> None:
-        status, _, script = self.request("GET", "/js/site.js?v=22")
+        status, _, script = self.request("GET", "/js/site.js?v=23")
         self.assertEqual(status, 200)
         source = script.decode("utf-8")
         self.assertIn('video.addEventListener("playing"', source)
@@ -218,14 +224,15 @@ class WebsiteServerTests(unittest.TestCase):
         self.assertIn(".reveal-on-scroll.is-visible", css)
         self.assertIn("@media (prefers-reduced-motion: reduce)", css)
 
-    def test_privacy_pages_identify_github_pages_and_session_storage(self) -> None:
+    def test_privacy_pages_identify_github_pages_and_cookie_storage_policy(self) -> None:
         for path in ("/privacidad", "/cookies"):
             with self.subTest(path=path):
                 _, _, body = self.request("GET", path)
                 text = body.decode("utf-8")
                 self.assertIn("GitHub Pages", text)
-                self.assertIn("session storage", text.lower())
                 self.assertNotIn("pesta?a", text)
+                if path == "/cookies":
+                    self.assertIn("sessionstorage", text.lower())
 
     def test_github_pages_build_only_publishes_allowlisted_site_files(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
@@ -251,7 +258,7 @@ class WebsiteServerTests(unittest.TestCase):
 
             index = (output / "index.html").read_text(encoding="utf-8")
             self.assertIn('href="/Rendifly-Manager/privacidad/"', index)
-            self.assertIn('src="/Rendifly-Manager/js/site.js?v=22"', index)
+            self.assertIn('src="/Rendifly-Manager/js/site.js?v=23"', index)
             self.assertFalse((output / "data" / "submissions.sqlite3").exists())
             self.assertFalse((output / "manage_submissions.py").exists())
             self.assertFalse((output / ".capture-data").exists())

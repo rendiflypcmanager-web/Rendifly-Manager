@@ -3,7 +3,17 @@
   const languageButton = document.querySelector("[data-language-toggle]");
   const themeButton = document.querySelector("[data-theme-toggle]");
   const darkPreference = window.matchMedia("(prefers-color-scheme: dark)");
+  const consentKey = "rendifly-site-storage-consent";
+  const themeKey = "rendifly-site-theme";
   let language = "es";
+  let storageConsent = null;
+
+  try {
+    const savedConsent = sessionStorage.getItem(consentKey);
+    if (savedConsent === "accepted" || savedConsent === "rejected") storageConsent = savedConsent;
+  } catch (error) {
+    console.warn("Could not read the website storage preference.", error);
+  }
 
   const currentTheme = () => root.dataset.theme === "system"
     ? (darkPreference.matches ? "dark" : "light")
@@ -46,22 +56,75 @@
 
   themeButton?.addEventListener("click", () => {
     root.dataset.theme = currentTheme() === "dark" ? "light" : "dark";
-    try {
-      sessionStorage.setItem("rendifly-site-theme", root.dataset.theme);
-    } catch (error) {
-      console.warn("Could not save the selected website theme for this tab.", error);
+    if (storageConsent === "accepted") {
+      try {
+        sessionStorage.setItem(themeKey, root.dataset.theme);
+      } catch (error) {
+        console.warn("Could not save the selected website theme for this tab.", error);
+      }
     }
     syncTheme();
   });
 
-  try {
-    const savedTheme = sessionStorage.getItem("rendifly-site-theme");
-    if (savedTheme === "light" || savedTheme === "dark") root.dataset.theme = savedTheme;
-  } catch (error) {
-    console.warn("Could not read the website theme saved for this tab.", error);
+  if (storageConsent === "accepted") {
+    try {
+      const savedTheme = sessionStorage.getItem(themeKey);
+      if (savedTheme === "light" || savedTheme === "dark") root.dataset.theme = savedTheme;
+    } catch (error) {
+      console.warn("Could not read the website theme saved for this tab.", error);
+    }
   }
   darkPreference.addEventListener?.("change", syncTheme);
   syncTheme();
+
+  const consentPanel = document.createElement("aside");
+  consentPanel.className = "cookie-consent";
+  consentPanel.hidden = true;
+  consentPanel.setAttribute("role", "region");
+  consentPanel.setAttribute("aria-labelledby", "cookie-consent-title");
+  consentPanel.innerHTML = `
+    <div class="cookie-consent-copy">
+      <strong id="cookie-consent-title" data-es="Cookies y preferencias" data-en="Cookies and preferences">Cookies y preferencias</strong>
+      <p data-es="No usamos cookies de publicidad ni analítica. Si aceptas, guardaremos el tema elegido solo durante esta sesión; si no, la web seguirá el tema de tu dispositivo." data-en="We use no advertising or analytics cookies. If you accept, we will save your chosen theme for this session only; otherwise, the site will use your device theme.">No usamos cookies de publicidad ni analítica. Si aceptas, guardaremos el tema elegido solo durante esta sesión; si no, la web seguirá el tema de tu dispositivo.</p>
+      <a href="/cookies" data-es="Leer política de cookies" data-en="Read the cookie policy">Leer política de cookies</a>
+    </div>
+    <div class="cookie-consent-actions">
+      <button type="button" class="cookie-consent-reject" data-cookie-reject data-es="Rechazar" data-en="Reject">Rechazar</button>
+      <button type="button" class="cookie-consent-accept" data-cookie-accept data-es="Aceptar" data-en="Accept">Aceptar</button>
+    </div>`;
+  document.body.append(consentPanel);
+
+  const saveConsent = (choice) => {
+    storageConsent = choice;
+    try {
+      sessionStorage.setItem(consentKey, choice);
+      if (choice === "accepted") sessionStorage.setItem(themeKey, root.dataset.theme);
+      else sessionStorage.removeItem(themeKey);
+    } catch (error) {
+      console.warn("Could not save the website storage preference.", error);
+    }
+    if (choice === "rejected") root.dataset.theme = "system";
+    syncTheme();
+    consentPanel.hidden = true;
+  };
+  consentPanel.querySelector("[data-cookie-accept]").addEventListener("click", () => saveConsent("accepted"));
+  consentPanel.querySelector("[data-cookie-reject]").addEventListener("click", () => saveConsent("rejected"));
+
+  document.querySelectorAll(".footer-cookie-note").forEach((note) => {
+    const settingsButton = document.createElement("button");
+    settingsButton.type = "button";
+    settingsButton.className = "cookie-settings-button";
+    settingsButton.dataset.es = "Preferencias";
+    settingsButton.dataset.en = "Preferences";
+    settingsButton.textContent = language === "es" ? "Preferencias" : "Preferences";
+    settingsButton.addEventListener("click", () => {
+      consentPanel.hidden = false;
+      consentPanel.querySelector("[data-cookie-accept]").focus();
+    });
+    note.append(settingsButton);
+  });
+
+  if (storageConsent === null) consentPanel.hidden = false;
 
   const releaseTabs = [...document.querySelectorAll("[data-release-tab]")];
   const selectRelease = (tab) => {
