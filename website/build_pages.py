@@ -18,6 +18,7 @@ STATIC_FILES = (
     Path("js/site.js"),
     Path("js/theme-init.js"),
     Path("images/rendifly-icon.png"),
+    Path("googlef9ef56743021c086.html"),
 )
 PUBLIC_ASSETS = (
     "rendifly-autopilot.webp",
