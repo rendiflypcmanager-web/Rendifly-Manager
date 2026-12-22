@@ -14,7 +14,7 @@ title: "[Bug] "
 ## Entorno / Environment
 
 - Versión de Rendifly / Rendifly version:
-- Windows 10 u 11 y versión / Windows 10 or 11 and version:
+- Versión de Windows 11 / Windows 11 version:
 - Sección afectada / Affected section:
 - Hardware relevante, si aplica / Relevant hardware, if applicable:
 

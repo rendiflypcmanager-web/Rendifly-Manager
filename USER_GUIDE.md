@@ -2,19 +2,21 @@
 
 [Volver al inicio / Back to the overview](README.md) · [Referencia completa / Full reference](DOCUMENTATION.md)
 
+> Esta guía describe la versión pública B1. B2 está en beta cerrada y puede diferir. / This guide covers public release B1. B2 is in closed beta and may differ.
+
 <a id="espanol"></a>
 
 ## Español
 
 ### Empieza aquí
 
-1. Consulta la [descarga y su disponibilidad](README.md#rendifly-download).
+1. Consulta la [descarga y su disponibilidad](README.md#descargar-e-instalar).
 2. Cuando tengas el instalador oficial, ejecútalo y sigue el asistente de Windows.
 3. Abre Rendifly Manager y completa la bienvenida. Puedes indicar cómo quieres que te llame y elegir una sección inicial.
 4. En **Configuración**, elige idioma, apariencia y comportamiento de la ventana.
 5. Abre **Inicio** para ver el estado general de tu PC.
 
-**Requisitos:** Windows 10 o Windows 11. Algunas métricas dependen del hardware y de los datos disponibles en Windows.
+**Requisitos:** Windows 11. Algunas métricas dependen del hardware y de los datos disponibles en Windows.
 
 ### Encuentra lo que necesitas
 
@@ -60,13 +62,13 @@
 
 ### Start here
 
-1. Check [download availability](README.md#rendifly-download).
+1. Check [download availability](README.en.md#download-and-install).
 2. Once you have the official installer, run it and follow the Windows setup wizard.
 3. Open Rendifly Manager and complete the welcome steps. You can choose a name and an initial section.
 4. In **Settings**, choose your language, appearance, and window behavior.
 5. Open **Home** for an overview of your PC.
 
-**Requirements:** Windows 10 or Windows 11. Some metrics depend on your hardware and the information available in Windows.
+**Requirements:** Windows 11. Some metrics depend on your hardware and the information available in Windows.
 
 ### Find what you need
 
@@ -108,4 +110,4 @@
 
 ---
 
-[Privacidad / Privacy](README.md#rendifly-privacy) · [Licencia / License](LICENSE.md) · [Inicio / Home](README.md)
+[Privacidad / Privacy](PRIVACY.es.md) · [Privacy policy](PRIVACY.md) · [Licencia / License](LICENSE) · [Inicio / Home](README.md)
